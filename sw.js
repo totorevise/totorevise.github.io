@@ -1,5 +1,5 @@
 /* Service worker : l'appli marche sans Internet une fois ouverte une première fois. */
-const CACHE = "revisions-v1";
+const CACHE = "revisions-v2";
 const FILES = ["./", "index.html", "mentions-legales.html", "manifest.webmanifest", "lib/pdf.min.js", "lib/pdf.worker.min.js",
   "fonts/inter-latin-400-normal.woff2", "fonts/inter-latin-500-normal.woff2", "fonts/inter-latin-600-normal.woff2", "fonts/archivo-latin-standard-normal.woff2",
   "icons/favicon.svg", "icons/favicon-32.png", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
